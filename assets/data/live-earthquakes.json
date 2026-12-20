@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T23:25:12.291Z",
+  "generated_at": "2026-12-20T02:14:37.297Z",
   "source": {
     "name": "U.S. Geological Survey (USGS)",
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
@@ -16,9 +16,9 @@
     "maxLon": 78,
     "label": "Approx. Pakistan region (23–38°N, 60–78°E)"
   },
-  "feed_generated_at": "2026-12-19T23:24:15.000Z",
+  "feed_generated_at": "2026-12-20T02:13:53.000Z",
   "feed_title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-  "source_count": 41,
+  "source_count": 48,
   "pakistan_region_events": [
     {
       "id": "us7000u7ac",
@@ -41,6 +41,101 @@
     }
   ],
   "worldwide_events": [
+    {
+      "id": "us7000u7ci",
+      "magnitude": 5.8,
+      "place": "South Sandwich Islands region",
+      "time": "2026-12-20T01:00:18.662Z",
+      "updated": "2026-12-20T01:24:17.731Z",
+      "depth_km": 10,
+      "coordinates": {
+        "lat": -60.9289,
+        "lon": -23.2279
+      },
+      "significance": 518,
+      "felt": 0,
+      "alert": "green",
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u7cg",
+      "magnitude": 4.8,
+      "place": "43 km S of Guisa, Cuba",
+      "time": "2026-12-20T00:32:44.682Z",
+      "updated": "2026-12-20T01:24:58.839Z",
+      "depth_km": 10,
+      "coordinates": {
+        "lat": 19.8674,
+        "lon": -76.6138
+      },
+      "significance": 355,
+      "felt": 3,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u7cb",
+      "magnitude": 3.3,
+      "place": "147 km WNW of Port Orford, Oregon",
+      "time": "2026-12-20T00:04:50.187Z",
+      "updated": "2026-12-20T01:06:58.040Z",
+      "depth_km": 10,
+      "coordinates": {
+        "lat": 43.0419,
+        "lon": -126.2546
+      },
+      "significance": 168,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cb",
+      "pakistan_region": false
+    },
+    {
+      "id": "aka2026zbzjqm",
+      "magnitude": 2.6,
+      "place": "32 km WNW of Karluk, Alaska",
+      "time": "2026-12-19T23:50:02.020Z",
+      "updated": "2026-12-19T23:54:01.981Z",
+      "depth_km": 69.2,
+      "coordinates": {
+        "lat": 57.706,
+        "lon": -154.943
+      },
+      "significance": 104,
+      "felt": 0,
+      "alert": null,
+      "status": "automatic",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbzjqm",
+      "pakistan_region": false
+    },
+    {
+      "id": "aka2026zbwnvx",
+      "magnitude": 3.6,
+      "place": "154 km WSW of Nikolski, Alaska",
+      "time": "2026-12-19T22:24:34.305Z",
+      "updated": "2026-12-20T00:01:19.891Z",
+      "depth_km": 22.3,
+      "coordinates": {
+        "lat": 52.243,
+        "lon": -170.833
+      },
+      "significance": 199,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbwnvx",
+      "pakistan_region": false
+    },
     {
       "id": "us7000u7bx",
       "magnitude": 4.7,
@@ -103,14 +198,14 @@
       "magnitude": 3.7,
       "place": "0 km SSW of Magas Arriba, Puerto Rico",
       "time": "2026-12-19T21:39:26.940Z",
-      "updated": "2026-12-19T22:35:54.961Z",
+      "updated": "2026-12-19T23:46:25.663Z",
       "depth_km": 12,
       "coordinates": {
         "lat": 18.0128,
         "lon": -66.7703
       },
-      "significance": 213,
-      "felt": 8,
+      "significance": 212,
+      "felt": 4,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
@@ -122,7 +217,7 @@
       "magnitude": 5.8,
       "place": "34 km ESE of Erciş, Turkey",
       "time": "2026-12-19T21:36:22.332Z",
-      "updated": "2026-12-19T22:26:24.555Z",
+      "updated": "2026-12-19T23:42:16.341Z",
       "depth_km": 10,
       "coordinates": {
         "lat": 38.91,
@@ -134,6 +229,25 @@
       "status": "reviewed",
       "tsunami": false,
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u7bm",
+      "magnitude": 4.4,
+      "place": "102 km NE of Kuji, Japan",
+      "time": "2026-12-19T21:31:19.253Z",
+      "updated": "2026-12-19T23:48:20.040Z",
+      "depth_km": 53.1,
+      "coordinates": {
+        "lat": 40.8317,
+        "lon": 142.6349
+      },
+      "significance": 298,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bm",
       "pakistan_region": false
     },
     {
@@ -191,6 +305,25 @@
       "status": "reviewed",
       "tsunami": false,
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yxrret",
+      "pakistan_region": false
+    },
+    {
+      "id": "aka2026zbrxcc",
+      "magnitude": 3.9,
+      "place": "289 km W of Adak, Alaska",
+      "time": "2026-12-19T20:05:30.306Z",
+      "updated": "2026-12-19T23:57:07.927Z",
+      "depth_km": 91.6,
+      "coordinates": {
+        "lat": 51.64,
+        "lon": 179.195
+      },
+      "significance": 234,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbrxcc",
       "pakistan_region": false
     },
     {
@@ -255,14 +388,14 @@
       "magnitude": 2.6,
       "place": "8 km WSW of Manhattan Beach, CA",
       "time": "2026-12-19T17:31:46.660Z",
-      "updated": "2026-12-19T19:51:49.228Z",
+      "updated": "2026-12-20T00:00:52.436Z",
       "depth_km": 10.3,
       "coordinates": {
         "lat": 33.8465,
         "lon": -118.4887
       },
-      "significance": 125,
-      "felt": 63,
+      "significance": 126,
+      "felt": 65,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
@@ -293,14 +426,14 @@
       "magnitude": 3.82,
       "place": "7 km SSE of Parkfield, CA",
       "time": "2026-12-19T16:23:17.540Z",
-      "updated": "2026-12-19T20:25:39.723Z",
+      "updated": "2026-12-20T01:26:25.439Z",
       "depth_km": 6.3,
       "coordinates": {
         "lat": 35.8408,
         "lon": -120.3915
       },
-      "significance": 250,
-      "felt": 65,
+      "significance": 251,
+      "felt": 67,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
@@ -521,14 +654,14 @@
       "magnitude": 3.57,
       "place": "6 km ENE of Simi Valley, CA",
       "time": "2026-12-19T10:34:09.090Z",
-      "updated": "2026-12-19T23:02:42.383Z",
+      "updated": "2026-12-20T01:47:42.207Z",
       "depth_km": 10.2,
       "coordinates": {
         "lat": 34.2978,
         "lon": -118.6872
       },
-      "significance": 536,
-      "felt": 1372,
+      "significance": 526,
+      "felt": 1380,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
