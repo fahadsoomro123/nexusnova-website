@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T16:49:26.159Z",
+  "generated_at": "2026-12-29T00:55:44.305Z",
   "source": {
     "name": "U.S. Geological Survey (USGS)",
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
@@ -16,37 +16,227 @@
     "maxLon": 78,
     "label": "Approx. Pakistan region (23–38°N, 60–78°E)"
   },
-  "feed_generated_at": "2026-12-28T16:48:49.000Z",
+  "feed_generated_at": "2026-12-29T00:55:43.000Z",
   "feed_title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-  "source_count": 46,
+  "source_count": 32,
   "pakistan_region_events": [
     {
-      "id": "us7000u8wt",
-      "magnitude": 5,
-      "place": "31 km SW of Ashkāsham, Afghanistan",
-      "time": "2026-12-27T22:11:38.834Z",
-      "updated": "2026-12-28T01:17:29.000Z",
-      "depth_km": 223.9,
+      "id": "us7000u933",
+      "magnitude": 4.2,
+      "place": "25 km SE of Khorugh, Tajikistan",
+      "time": "2026-12-29T00:05:24.449Z",
+      "updated": "2026-12-29T00:28:11.040Z",
+      "depth_km": 126.7,
       "coordinates": {
-        "lat": 36.5095,
-        "lon": 71.2612
+        "lat": 37.3475,
+        "lon": 71.7786
       },
-      "significance": 386,
-      "felt": 4,
+      "significance": 271,
+      "felt": 0,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u933",
+      "pakistan_region": true
+    },
+    {
+      "id": "us7000u92r",
+      "magnitude": 4.2,
+      "place": "29 km SE of Jurm, Afghanistan",
+      "time": "2026-12-28T21:42:14.206Z",
+      "updated": "2026-12-28T22:38:43.040Z",
+      "depth_km": 198.7,
+      "coordinates": {
+        "lat": 36.6422,
+        "lon": 71.0243
+      },
+      "significance": 271,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u92r",
+      "pakistan_region": true
+    },
+    {
+      "id": "us7000u91j",
+      "magnitude": 4.5,
+      "place": "18 km ESE of Jurm, Afghanistan",
+      "time": "2026-12-28T17:47:07.498Z",
+      "updated": "2026-12-28T18:00:04.040Z",
+      "depth_km": 92.2,
+      "coordinates": {
+        "lat": 36.8105,
+        "lon": 71.0275
+      },
+      "significance": 312,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
       "pakistan_region": true
     }
   ],
   "worldwide_events": [
     {
+      "id": "us7000u933",
+      "magnitude": 4.2,
+      "place": "25 km SE of Khorugh, Tajikistan",
+      "time": "2026-12-29T00:05:24.449Z",
+      "updated": "2026-12-29T00:28:11.040Z",
+      "depth_km": 126.7,
+      "coordinates": {
+        "lat": 37.3475,
+        "lon": 71.7786
+      },
+      "significance": 271,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u933",
+      "pakistan_region": true
+    },
+    {
+      "id": "pr71542413",
+      "magnitude": 2.61,
+      "place": "2 km WSW of Aguas Buenas, Puerto Rico",
+      "time": "2026-12-28T23:55:54.600Z",
+      "updated": "2026-12-29T00:07:56.820Z",
+      "depth_km": 48.8,
+      "coordinates": {
+        "lat": 18.2515,
+        "lon": -66.1262
+      },
+      "significance": 105,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542413",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u92r",
+      "magnitude": 4.2,
+      "place": "29 km SE of Jurm, Afghanistan",
+      "time": "2026-12-28T21:42:14.206Z",
+      "updated": "2026-12-28T22:38:43.040Z",
+      "depth_km": 198.7,
+      "coordinates": {
+        "lat": 36.6422,
+        "lon": 71.0243
+      },
+      "significance": 271,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u92r",
+      "pakistan_region": true
+    },
+    {
+      "id": "us7000u928",
+      "magnitude": 5.3,
+      "place": "86 km SSW of Acajutla, El Salvador",
+      "time": "2026-12-28T19:48:14.766Z",
+      "updated": "2026-12-28T21:53:25.755Z",
+      "depth_km": 26.2,
+      "coordinates": {
+        "lat": 12.8949,
+        "lon": -90.1782
+      },
+      "significance": 433,
+      "felt": 3,
+      "alert": "green",
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u921",
+      "magnitude": 4.7,
+      "place": "153 km NNW of Caluula, Somalia",
+      "time": "2026-12-28T19:28:21.711Z",
+      "updated": "2026-12-28T19:43:45.040Z",
+      "depth_km": 10,
+      "coordinates": {
+        "lat": 13.291,
+        "lon": 50.3283
+      },
+      "significance": 340,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u91t",
+      "magnitude": 5.1,
+      "place": "61 km WSW of Ternate, Indonesia",
+      "time": "2026-12-28T18:45:33.494Z",
+      "updated": "2026-12-28T19:30:44.729Z",
+      "depth_km": 64.5,
+      "coordinates": {
+        "lat": 0.5208,
+        "lon": 126.9013
+      },
+      "significance": 400,
+      "felt": 1,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+      "pakistan_region": false
+    },
+    {
+      "id": "pr71542388",
+      "magnitude": 3.43,
+      "place": "99 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+      "time": "2026-12-28T17:55:04.220Z",
+      "updated": "2026-12-28T18:14:00.990Z",
+      "depth_km": 75.1,
+      "coordinates": {
+        "lat": 19.2163,
+        "lon": -65.1505
+      },
+      "significance": 181,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542388",
+      "pakistan_region": false
+    },
+    {
+      "id": "us7000u91j",
+      "magnitude": 4.5,
+      "place": "18 km ESE of Jurm, Afghanistan",
+      "time": "2026-12-28T17:47:07.498Z",
+      "updated": "2026-12-28T18:00:04.040Z",
+      "depth_km": 92.2,
+      "coordinates": {
+        "lat": 36.8105,
+        "lon": 71.0275
+      },
+      "significance": 312,
+      "felt": 0,
+      "alert": null,
+      "status": "reviewed",
+      "tsunami": false,
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
+      "pakistan_region": true
+    },
+    {
       "id": "uu80168866",
       "magnitude": 2.97,
       "place": "17 km NE of Milford, Utah",
       "time": "2026-12-28T15:39:49.100Z",
-      "updated": "2026-12-28T16:45:18.129Z",
+      "updated": "2026-12-28T18:50:42.872Z",
       "depth_km": 2.5,
       "coordinates": {
         "lat": 38.5215,
@@ -84,14 +274,14 @@
       "magnitude": 3.1,
       "place": "10 km SSE of Midland, Texas",
       "time": "2026-12-28T14:22:26.726Z",
-      "updated": "2026-12-28T16:41:20.839Z",
+      "updated": "2026-12-29T00:20:14.744Z",
       "depth_km": 8.4,
       "coordinates": {
         "lat": 31.902,
         "lon": -102.054
       },
-      "significance": 158,
-      "felt": 24,
+      "significance": 161,
+      "felt": 31,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
@@ -331,14 +521,14 @@
       "magnitude": 4.5,
       "place": "27 km NNW of Coquimbo, Chile",
       "time": "2026-12-28T07:21:05.135Z",
-      "updated": "2026-12-28T11:50:25.330Z",
+      "updated": "2026-12-28T23:41:32.057Z",
       "depth_km": 50.4,
       "coordinates": {
         "lat": -29.7404,
         "lon": -71.4942
       },
-      "significance": 312,
-      "felt": 2,
+      "significance": 313,
+      "felt": 3,
       "alert": null,
       "status": "reviewed",
       "tsunami": false,
@@ -495,424 +685,6 @@
       "status": "reviewed",
       "tsunami": false,
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqwgod",
-      "pakistan_region": false
-    },
-    {
-      "id": "aka2026zqvfaj",
-      "magnitude": 3.4,
-      "place": "140 km SE of Perryville, Alaska",
-      "time": "2026-12-28T00:39:04.826Z",
-      "updated": "2026-12-28T03:30:11.040Z",
-      "depth_km": 27.3,
-      "coordinates": {
-        "lat": 54.995,
-        "lon": -157.611
-      },
-      "significance": 178,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqvfaj",
-      "pakistan_region": false
-    },
-    {
-      "id": "aka2026zquzse",
-      "magnitude": 2.5,
-      "place": "20 km SSW of Skwentna, Alaska",
-      "time": "2026-12-28T00:32:55.386Z",
-      "updated": "2026-12-28T02:01:01.945Z",
-      "depth_km": 93.5,
-      "coordinates": {
-        "lat": 61.82,
-        "lon": -151.532
-      },
-      "significance": 96,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zquzse",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8xk",
-      "magnitude": 4.3,
-      "place": "27 km W of Fry, Greece",
-      "time": "2026-12-28T00:29:07.949Z",
-      "updated": "2026-12-28T01:57:12.040Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": 35.4133,
-        "lon": 26.6232
-      },
-      "significance": 284,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8xk",
-      "pakistan_region": false
-    },
-    {
-      "id": "nc75484906",
-      "magnitude": 2.54,
-      "place": "2 km NE of San Ramon, CA",
-      "time": "2026-12-28T00:25:09.140Z",
-      "updated": "2026-12-28T05:17:53.665Z",
-      "depth_km": 8.7,
-      "coordinates": {
-        "lat": 37.7923,
-        "lon": -121.9562
-      },
-      "significance": 103,
-      "felt": 12,
-      "alert": null,
-      "status": "automatic",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484906",
-      "pakistan_region": false
-    },
-    {
-      "id": "aka2026zquint",
-      "magnitude": 2.5,
-      "place": "20 km NW of Beluga, Alaska",
-      "time": "2026-12-28T00:12:58.327Z",
-      "updated": "2026-12-28T01:57:31.692Z",
-      "depth_km": 79.6,
-      "coordinates": {
-        "lat": 61.261,
-        "lon": -151.362
-      },
-      "significance": 96,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zquint",
-      "pakistan_region": false
-    },
-    {
-      "id": "nc75484881",
-      "magnitude": 2.93,
-      "place": "3 km NE of San Ramon, CA",
-      "time": "2026-12-28T00:10:02.730Z",
-      "updated": "2026-12-28T02:01:33.654Z",
-      "depth_km": 9.2,
-      "coordinates": {
-        "lat": 37.7937,
-        "lon": -121.954
-      },
-      "significance": 158,
-      "felt": 73,
-      "alert": null,
-      "status": "automatic",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484881",
-      "pakistan_region": false
-    },
-    {
-      "id": "pr71542343",
-      "magnitude": 2.97,
-      "place": "3 km S of Guánica, Puerto Rico",
-      "time": "2026-12-27T23:38:13.550Z",
-      "updated": "2026-12-27T23:59:22.260Z",
-      "depth_km": 13.7,
-      "coordinates": {
-        "lat": 17.9425,
-        "lon": -66.911
-      },
-      "significance": 136,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542343",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8ww",
-      "magnitude": 4.9,
-      "place": "31 km WNW of Fry, Greece",
-      "time": "2026-12-27T22:30:36.739Z",
-      "updated": "2026-12-28T00:25:41.040Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": 35.527,
-        "lon": 26.6068
-      },
-      "significance": 369,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wt",
-      "magnitude": 5,
-      "place": "31 km SW of Ashkāsham, Afghanistan",
-      "time": "2026-12-27T22:11:38.834Z",
-      "updated": "2026-12-28T01:17:29.000Z",
-      "depth_km": 223.9,
-      "coordinates": {
-        "lat": 36.5095,
-        "lon": 71.2612
-      },
-      "significance": 386,
-      "felt": 4,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
-      "pakistan_region": true
-    },
-    {
-      "id": "us7000u8wr",
-      "magnitude": 5.3,
-      "place": "43 km NW of Fry, Greece",
-      "time": "2026-12-27T22:04:06.382Z",
-      "updated": "2026-12-28T06:13:49.182Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": 35.644,
-        "lon": 26.53
-      },
-      "significance": 433,
-      "felt": 1,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wm",
-      "magnitude": 2.7,
-      "place": "2 km SW of Walker, California",
-      "time": "2026-12-27T21:52:31.402Z",
-      "updated": "2026-12-27T23:07:14.040Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": 38.4978,
-        "lon": -119.5005
-      },
-      "significance": 112,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wm",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wl",
-      "magnitude": 5.7,
-      "place": "234 km WSW of Kavieng, Papua New Guinea",
-      "time": "2026-12-27T21:43:33.640Z",
-      "updated": "2026-12-28T14:43:21.293Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": -3.5039,
-        "lon": 148.8987
-      },
-      "significance": 500,
-      "felt": 0,
-      "alert": "green",
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wk",
-      "magnitude": 5.1,
-      "place": "133 km SW of Merizo Village, Guam",
-      "time": "2026-12-27T21:40:07.858Z",
-      "updated": "2026-12-28T15:50:11.256Z",
-      "depth_km": 35,
-      "coordinates": {
-        "lat": 12.5296,
-        "lon": 143.6892
-      },
-      "significance": 400,
-      "felt": 0,
-      "alert": "green",
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wj",
-      "magnitude": 5.8,
-      "place": "216 km SE of Lorengau, Papua New Guinea",
-      "time": "2026-12-27T21:29:19.461Z",
-      "updated": "2026-12-28T14:55:28.582Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": -3.3242,
-        "lon": 148.7332
-      },
-      "significance": 518,
-      "felt": 0,
-      "alert": "green",
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wi",
-      "magnitude": 4.9,
-      "place": "36 km WNW of Fry, Greece",
-      "time": "2026-12-27T21:06:45.110Z",
-      "updated": "2026-12-28T06:33:23.042Z",
-      "depth_km": 10,
-      "coordinates": {
-        "lat": 35.5881,
-        "lon": 26.5743
-      },
-      "significance": 370,
-      "felt": 3,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wc",
-      "magnitude": 4.3,
-      "place": "Kermadec Islands region",
-      "time": "2026-12-27T20:50:27.216Z",
-      "updated": "2026-12-27T21:35:27.040Z",
-      "depth_km": 448,
-      "coordinates": {
-        "lat": -31.371,
-        "lon": 179.699
-      },
-      "significance": 284,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wc",
-      "pakistan_region": false
-    },
-    {
-      "id": "nc75484811",
-      "magnitude": 3.4,
-      "place": "12 km WSW of Rio Dell, CA",
-      "time": "2026-12-27T20:47:09.530Z",
-      "updated": "2026-12-28T07:14:23.496Z",
-      "depth_km": 27.7,
-      "coordinates": {
-        "lat": 40.4497,
-        "lon": -124.2282
-      },
-      "significance": 183,
-      "felt": 17,
-      "alert": null,
-      "status": "automatic",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484811",
-      "pakistan_region": false
-    },
-    {
-      "id": "us7000u8wa",
-      "magnitude": 4.7,
-      "place": "Banda Sea",
-      "time": "2026-12-27T20:32:58.193Z",
-      "updated": "2026-12-27T20:54:57.040Z",
-      "depth_km": 177.3,
-      "coordinates": {
-        "lat": -6.5956,
-        "lon": 129.8352
-      },
-      "significance": 340,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa",
-      "pakistan_region": false
-    },
-    {
-      "id": "aka2026zqjibs",
-      "magnitude": 4,
-      "place": "91 km SW of Atka, Alaska",
-      "time": "2026-12-27T18:42:52.035Z",
-      "updated": "2026-12-28T01:45:35.189Z",
-      "depth_km": 13,
-      "coordinates": {
-        "lat": 51.584,
-        "lon": -175.087
-      },
-      "significance": 246,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqjibs",
-      "pakistan_region": false
-    },
-    {
-      "id": "uu80168836",
-      "magnitude": 2.57,
-      "place": "15 km E of Brian Head, Utah",
-      "time": "2026-12-27T18:38:55.900Z",
-      "updated": "2026-12-27T19:20:02.117Z",
-      "depth_km": 8,
-      "coordinates": {
-        "lat": 37.7052,
-        "lon": -112.6777
-      },
-      "significance": 102,
-      "felt": 1,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168836",
-      "pakistan_region": false
-    },
-    {
-      "id": "pr71542333",
-      "magnitude": 2.51,
-      "place": "6 km SE of Adjuntas, Puerto Rico",
-      "time": "2026-12-27T18:36:55.770Z",
-      "updated": "2026-12-27T19:24:18.250Z",
-      "depth_km": 17.4,
-      "coordinates": {
-        "lat": 18.1203,
-        "lon": -66.6758
-      },
-      "significance": 97,
-      "felt": 0,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542333",
-      "pakistan_region": false
-    },
-    {
-      "id": "pr2026361000",
-      "magnitude": 3.76,
-      "place": "3 km W of Aguas Buenas, Puerto Rico",
-      "time": "2026-12-27T18:14:28.550Z",
-      "updated": "2026-12-28T10:56:08.988Z",
-      "depth_km": 48,
-      "coordinates": {
-        "lat": 18.255,
-        "lon": -66.1336
-      },
-      "significance": 224,
-      "felt": 20,
-      "alert": null,
-      "status": "reviewed",
-      "tsunami": false,
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026361000",
       "pakistan_region": false
     }
   ]
